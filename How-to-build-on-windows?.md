@@ -1,5 +1,20 @@
 ## Build instructions
 
+### Setup Build environment   
+
+Download and install GCC Embedded for windows; https://launchpad.net/gcc-arm-embedded  
+
+To install the GCC compiler for ARM all you have to do is run the win32 installer available on the linked website above. Make sure  you select Add path to environment variable & launch gccvar.bat at the end of the installation  
+
+or add it to your environment path  
+  
+Download and install Make Tools; http://gnuwin32.sourceforge.net/packages/make.htm  
+
+add it to your environment path  
+
+Download git for windows; https://www.git-scm.com/download/win  
+add it to your path  
+
 ### Download: 
 open cmd and cd to desired download location
 
