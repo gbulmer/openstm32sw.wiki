@@ -18,12 +18,16 @@ add it to your path
 ### Download: 
 open cmd and cd to desired download location
 
-`git clone https://github.com/gbulmer/openstm32sw.git`
+`git clone https://github.com/gbulmer/openstm32sw.git`  
 
-`cd openstm32sw`
-`cd stm32f4`
-`cd maple-bootloader`
-`make`
+`cd openstm32sw`  
+
+`cd stm32f4`  
+
+`cd maple-bootloader`  
+
+`make`  
+
 
 if successful, you will find the maple-bootloader/bootloader in build dir  
 
@@ -38,17 +42,22 @@ building libmaple for stm32f4;
 
 assuming you are still in maple-bootloader dir  
 
-`cd ..`
-`cd libmaple`
-`make library`
+`cd ..`  
+
+`cd libmaple`  
+
+`make library`  
+
   
 
 while building libmaple if you get error; (*funcPtr) defined but not used  
 
 edit  
 
-`libmaple/usb/usb_hardware.c`
+`libmaple/usb/usb_hardware.c`  
+
 and comment line 87; as /*typedef void (*funcPtr)(void);*/  
 
-`make clean`
-`make library`
+`make clean`  
+
+`make library`  
