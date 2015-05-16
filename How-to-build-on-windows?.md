@@ -15,7 +15,7 @@ add it to your environment path
 Download git for windows; https://www.git-scm.com/download/win  
 add it to your path  
 
-### Download: 
+### Download and Build: 
 open cmd and cd to desired download location
 
 `git clone https://github.com/gbulmer/openstm32sw.git`  
@@ -61,3 +61,5 @@ and comment line 87; as /*typedef void (*funcPtr)(void);*/
 `make clean`  
 
 `make library`  
+
+the built libarary can be found under libmaple/build directory
